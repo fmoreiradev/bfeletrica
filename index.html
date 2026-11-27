@@ -4,6 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#0a0a0a" />
+<!-- CONFIGURAÇÃO PWA — BF ELÉTRICA -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+
+
 
 <!-- ======================================================
      SEO — BF ELÉTRICA / FELIPE
@@ -3602,6 +3610,27 @@ else init();
 
 /* Exposição para debug */
 window.BF = { config: STORE_CONFIG, products: PRODUCTS, services: SERVICES, plans: PLANS, packages: PACKAGES, state: State, addToCart, cartTotal, toggleFav, Modal, Toast };
+</script>
+<!-- REGISTRO DO SERVICE WORKER -->
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("/service-worker.js")
+      .then(registration => {
+        console.log(
+          "BF Elétrica PWA ativo:",
+          registration.scope
+        );
+      })
+      .catch(error => {
+        console.error(
+          "Erro ao registrar PWA:",
+          error
+        );
+      });
+  });
+}
 </script>
 </body>
 </html>
