@@ -1,0 +1,23 @@
+
+{
+  "id": "/",
+  "name": "BF Elétrica",
+  "short_name": "BF Elétrica",
+  "description": "Instalação, manutenção e soluções elétricas.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050505",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+
